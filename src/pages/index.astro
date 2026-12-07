@@ -9,6 +9,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 const items = [
   { label: "BUGGY LAGGY'S", href: "/", page: "home" },
   { label: "Errant Ant", href: "/#errant-ant" },
+  { label: "Errant Tools", href: "/#errant-tools" },
   { label: "Contact", href: "/#contact" }
 ];
 ---
@@ -21,6 +22,12 @@ const items = [
       <Tile color="var(--tile-blue)" href="https://errantant.com" class="errant-ant">
         <img class="vui-tile-picture" src="/errant-ant.webp" alt="Errant Ant" width="1232" height="706" decoding="async" />
         <span class="vui-tile-chip">Coming soon</span>
+      </Tile>
+    </TileGroup>
+
+    <TileGroup title="Errant Tools" id="errant-tools">
+      <Tile cols={4} rows={2} color="var(--tile-navy)" href="https://errantant.com/tools/" title="Errant Tools" caption="Coming soon" class="errant-tools">
+        <img class="errant-tools-icon" src="/errant-tools.webp" alt="" width="256" height="256" decoding="async" />
       </Tile>
     </TileGroup>
 

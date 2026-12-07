@@ -47,6 +47,12 @@
   font-size: calc(10 * var(--vui-u));
 }
 
+/* Errant Tools: its app icon above the tile's title. */
+.errant-tools-icon {
+  width: calc(44 * var(--vui-u));
+  height: auto;
+}
+
 .studio .vui-tile-body {
   display: flex;
   flex-direction: column;
