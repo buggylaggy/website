@@ -1,53 +1,48 @@
 ---
-import PageBackdrop from "vui-web/PageBackdrop.astro";
-import Tile from "vui-web/Tile.astro";
-import TileGroup from "vui-web/TileGroup.astro";
-import TileWall from "vui-web/TileWall.astro";
-import TopBar from "vui-web/TopBar.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
-
-const items = [
-  { label: "BUGGY LAGGY'S", href: "/", page: "home" },
-  { label: "Errant Ant", href: "/#errant-ant" },
-  { label: "Errant Tools", href: "/#errant-tools" },
-  { label: "Contact", href: "/#contact" }
-];
 ---
-<BaseLayout title="Buggy Laggy — Independent game and app development" description="Buggy Laggy Limited is an independent game and app development and publishing company.">
-  <PageBackdrop />
-  <TopBar items={items} current="home" />
+<BaseLayout title="Buggy Laggy · Independent app studio" description="Buggy Laggy Limited is an independent studio making apps for reading and everyday work: Errant Ant and Errant Tools.">
+  <main class="page">
+    <header>
+      <img class="logo" src="/logo.svg" alt="" width="128" height="128" />
+      <h1>Buggy Laggy</h1>
+      <p class="lead">We make apps for reading and everyday work.</p>
+    </header>
 
-  <TileWall>
-    <TileGroup title="Errant Ant" id="errant-ant" full>
-      <Tile color="var(--tile-blue)" href="https://errantant.com" class="errant-ant">
-        <img class="vui-tile-picture" src="/errant-ant.webp" alt="Errant Ant" width="1232" height="706" decoding="async" />
-        <span class="vui-tile-chip">Coming soon</span>
-      </Tile>
-    </TileGroup>
+    <ul class="apps">
+      <li class="app">
+        <img class="app-icon" src="/errant-ant.webp" alt="" width="256" height="256" decoding="async" />
+        <div>
+          <h2>Errant Ant</h2>
+          <p>Learn languages by reading.</p>
+          <p class="platforms">Windows · macOS · Linux</p>
+        </div>
+        <div class="app-status">
+          <p class="state">Out now · Early Access</p>
+          <p class="links">
+            <a href="https://store.steampowered.com/app/5507590">Steam →</a>
+            <a href="https://apps.microsoft.com/detail/9PD02WCJVDQC">Microsoft Store →</a>
+            <a href="https://errantant.com">errantant.com →</a>
+          </p>
+        </div>
+      </li>
+      <li class="app">
+        <img class="app-icon" src="/errant-tools.webp" alt="" width="256" height="256" decoding="async" />
+        <div>
+          <h2>Errant Tools</h2>
+          <p>Four keys for whatever is on your screen.</p>
+        </div>
+        <div class="app-status">
+          <p class="state">Coming soon</p>
+          <p class="links"><a href="https://errantant.com/tools/">errantant.com/tools →</a></p>
+        </div>
+      </li>
+    </ul>
 
-    <TileGroup title="Errant Tools" id="errant-tools">
-      <Tile cols={4} rows={2} color="var(--tile-navy)" href="https://errantant.com/tools/" title="Errant Tools" caption="Coming soon" class="errant-tools">
-        <img class="errant-tools-icon" src="/errant-tools.webp" alt="" width="256" height="256" decoding="async" />
-      </Tile>
-    </TileGroup>
-
-    <TileGroup title="Buggy Laggy" id="studio">
-      <Tile cols={4} rows={2} color="var(--tile-blue)" class="studio">
-        <img class="studio-logo" src="/logo.svg" alt="" width="16" height="16" />
-        <p class="studio-text">We make indie games and apps.</p>
-      </Tile>
-      <Tile cols={4} rows={2} color="var(--tile-slate)" title="Buggy Laggy's Vector Campaign" caption="Coming late 2026" />
-    </TileGroup>
-
-    <TileGroup title="Contact" id="contact">
-      <Tile cols={2} color="var(--tile-steel)" title="Email" href="mailto:dev@buggylaggy.com">
-        <img class="tile-icon" src="/icons/email.svg" alt="" width="123" height="89" />
-      </Tile>
-      <Tile cols={2} color="var(--tile-navy)" title="GitHub" href="https://github.com/buggylaggy" target="_blank" rel="noreferrer">
-        <img class="tile-icon" src="/icons/github.svg" alt="" width="512" height="500" />
-      </Tile>
-    </TileGroup>
-  </TileWall>
-
-  <footer class="site-footer">© 2026 Buggy Laggy Limited</footer>
+    <footer>
+      <a href="mailto:dev@buggylaggy.com">dev@buggylaggy.com</a>
+      <a href="https://github.com/buggylaggy">GitHub</a>
+      <span class="copyright">© 2026 Buggy Laggy Limited</span>
+    </footer>
+  </main>
 </BaseLayout>
